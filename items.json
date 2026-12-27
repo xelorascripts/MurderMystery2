@@ -10,7 +10,7 @@
     {
       "name": "Spearmint_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔫"
     },
     {
@@ -40,7 +40,7 @@
     {
       "name": "Adurite",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -52,13 +52,13 @@
     {
       "name": "Frozen_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🗡️"
     },
     {
       "name": "Igloo_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -76,7 +76,7 @@
     {
       "name": "Cupid_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
@@ -100,13 +100,13 @@
     {
       "name": "Gingercookie_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🗡️"
     },
     {
       "name": "Energized_K_2025",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔫"
     },
     {
@@ -124,7 +124,7 @@
     {
       "name": "Strawberries_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
@@ -166,7 +166,7 @@
     {
       "name": "Frozen_G_2025",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔫"
     },
     {
@@ -226,7 +226,7 @@
     {
       "name": "BaubleChroma",
       "game": "mm2",
-      "price": 600,
+      "price": 620,
       "emoji": "🌈"
     },
     {
@@ -262,7 +262,7 @@
     {
       "name": "Reindeer",
       "game": "mm2",
-      "price": 0.06,
+      "price": 0.04,
       "emoji": "🐕"
     },
     {
@@ -274,7 +274,7 @@
     {
       "name": "Santa",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🐕"
     },
     {
@@ -472,7 +472,7 @@
     {
       "name": "TreeGun2023",
       "game": "mm2",
-      "price": 73,
+      "price": 72,
       "emoji": "🎄🔫"
     },
     {
@@ -574,7 +574,7 @@
     {
       "name": "GhostKnife",
       "game": "mm2",
-      "price": 0.16,
+      "price": 0.1,
       "emoji": "👻🗡️"
     },
     {
@@ -760,7 +760,7 @@
     {
       "name": "Cola",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -790,7 +790,7 @@
     {
       "name": "Blossom_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
@@ -1240,7 +1240,7 @@
     {
       "name": "WatergunChroma",
       "game": "mm2",
-      "price": 45,
+      "price": 43,
       "emoji": "🌈💧"
     },
     {
@@ -1288,7 +1288,7 @@
     {
       "name": "Icey",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "❄️"
     },
     {
@@ -1300,7 +1300,7 @@
     {
       "name": "Cardboard",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -1318,7 +1318,7 @@
     {
       "name": "Graffiti",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -1354,7 +1354,7 @@
     {
       "name": "DeepSea",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🌊"
     },
     {
@@ -1396,13 +1396,13 @@
     {
       "name": "Starfish_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "TravelerGun",
       "game": "mm2",
-      "price": 85,
+      "price": 86,
       "emoji": "🧭🔫"
     },
     {
@@ -1510,13 +1510,13 @@
     {
       "name": "Bio_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "☣️"
     },
     {
       "name": "Tree_G_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🎄"
     },
     {
@@ -1528,19 +1528,19 @@
     {
       "name": "Marble_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Snowy",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Cursed_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -1552,7 +1552,7 @@
     {
       "name": "Candies",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -1564,13 +1564,13 @@
     {
       "name": "Wrapped_K_2018",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Splat",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -1588,7 +1588,7 @@
     {
       "name": "Eyeball_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -1600,19 +1600,19 @@
     {
       "name": "Chromatic_G_2023",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🌈"
     },
     {
       "name": "Glowy_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "FallCamo_G_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -1624,13 +1624,13 @@
     {
       "name": "PopArt_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Turtle_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -1642,13 +1642,13 @@
     {
       "name": "Robot_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Copper",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -1666,31 +1666,31 @@
     {
       "name": "Carrot_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Painted_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Popsicle_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Santa_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🎅"
     },
     {
       "name": "Star",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -1702,31 +1702,31 @@
     {
       "name": "Runic_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Carved_G_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Icicles_K_2018",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Darkness_G_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🌑"
     },
     {
       "name": "Eyes_K_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -1738,31 +1738,31 @@
     {
       "name": "Snowman_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Stalker",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Camo",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Soda_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Giftwrap_K_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -1774,13 +1774,13 @@
     {
       "name": "Splatter",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Pig",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -1798,13 +1798,13 @@
     {
       "name": "Logcutter_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Eyes_G_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -1816,19 +1816,19 @@
     {
       "name": "Brains",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Carrot_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Pool_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -1840,13 +1840,13 @@
     {
       "name": "Ghosts_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "👻"
     },
     {
       "name": "Moons_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -1864,67 +1864,67 @@
     {
       "name": "Bleached",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Borders",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Butterflies_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "TreeGun",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🎄🔫"
     },
     {
       "name": "MLG",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Carved_K_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Ghosts_G_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "👻"
     },
     {
       "name": "Frosted_G_2019",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "❄️"
     },
     {
       "name": "PopArt_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Present_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Mummy_K_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -1936,7 +1936,7 @@
     {
       "name": "Cracks_G_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -1966,19 +1966,19 @@
     {
       "name": "Candied_G_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Frostflame_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "❄️"
     },
     {
       "name": "Santa2017",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🎅"
     },
     {
@@ -1990,19 +1990,19 @@
     {
       "name": "Ripper_K_2020",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Pea",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Fragile_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -2032,7 +2032,7 @@
     {
       "name": "Snowflakes_K_2019",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -2050,13 +2050,13 @@
     {
       "name": "Bells_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Ornaments_G_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -2068,7 +2068,7 @@
     {
       "name": "Starry_K_2021",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -2080,13 +2080,13 @@
     {
       "name": "WebbedK",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Soda_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -2098,7 +2098,7 @@
     {
       "name": "Bunny",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -2110,7 +2110,7 @@
     {
       "name": "Tree_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🎄"
     },
     {
@@ -2140,25 +2140,25 @@
     {
       "name": "Kool",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Snowy2017",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Apoc_K_2022",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Fox",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -2170,25 +2170,25 @@
     {
       "name": "Candleflame_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Gift",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Frosty",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "❄️"
     },
     {
       "name": "Tropical_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -2212,19 +2212,19 @@
     {
       "name": "Ginger",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Fireplace_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔥"
     },
     {
       "name": "Ginger_K_2018",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -2236,7 +2236,7 @@
     {
       "name": "Sweater",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -2254,13 +2254,13 @@
     {
       "name": "Fragile_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Snowman_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -2272,19 +2272,19 @@
     {
       "name": "Carrot_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Ornament2Gun",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔫"
     },
     {
       "name": "Rose_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -2302,7 +2302,7 @@
     {
       "name": "Elitey",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -2314,13 +2314,13 @@
     {
       "name": "Tree2017",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🎄"
     },
     {
       "name": "Watcher_K_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -2332,13 +2332,13 @@
     {
       "name": "Ritual_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Ornament1Gun",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔫"
     },
     {
@@ -2356,7 +2356,7 @@
     {
       "name": "Vines_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -2374,7 +2374,7 @@
     {
       "name": "Trees_K_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🎄"
     },
     {
@@ -2410,7 +2410,7 @@
     {
       "name": "Nuke_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -2440,25 +2440,25 @@
     {
       "name": "Cold",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Wavy_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Ribbons_K_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Skelly",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -2488,25 +2488,25 @@
     {
       "name": "Cane_G_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Clownfish_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Clownfish_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "HL2",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -2536,19 +2536,19 @@
     {
       "name": "Electro",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Palms_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Frostflame_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "❄️"
     },
     {
@@ -2566,13 +2566,13 @@
     {
       "name": "Engraved",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Fallout",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -2584,7 +2584,7 @@
     {
       "name": "Sleigh_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -2596,7 +2596,7 @@
     {
       "name": "Sharky_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🦈"
     },
     {
@@ -2608,13 +2608,13 @@
     {
       "name": "Clan",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Fanta",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -2626,7 +2626,7 @@
     {
       "name": "Whiteout",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -2644,19 +2644,19 @@
     {
       "name": "Candied_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Stockings_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Wavy_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -2668,19 +2668,19 @@
     {
       "name": "Giftbag_G_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "8bit",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Sandy",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -2710,13 +2710,13 @@
     {
       "name": "Bit",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "RainbowGun",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔫🌈"
     },
     {
@@ -2734,25 +2734,25 @@
     {
       "name": "Iron",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Magma_K_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Bones_K_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Night",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -2776,7 +2776,7 @@
     {
       "name": "Monster_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -2806,31 +2806,31 @@
     {
       "name": "Haunted_K_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Eco",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Constellation_K_2024",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Bleed",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Igloo_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -2854,7 +2854,7 @@
     {
       "name": "Zombie_K_2021",
       "game": "mm2",
-      "price": 0.14,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -2866,7 +2866,7 @@
     {
       "name": "Dolphins_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -2890,25 +2890,25 @@
     {
       "name": "Floral_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Frostfade_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "❄️"
     },
     {
       "name": "Mistletoe_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "CamoKnife",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🗡️"
     },
     {
@@ -2926,13 +2926,13 @@
     {
       "name": "Eggs",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Holly_K_2018",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -2944,7 +2944,7 @@
     {
       "name": "Space",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🚀"
     },
     {
@@ -2968,7 +2968,7 @@
     {
       "name": "LoveGun",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -2998,7 +2998,7 @@
     {
       "name": "Bluesteel",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -3010,19 +3010,19 @@
     {
       "name": "Leaf",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Tree_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🎄"
     },
     {
       "name": "Valentine",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -3034,13 +3034,13 @@
     {
       "name": "Dew",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Chick_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -3052,7 +3052,7 @@
     {
       "name": "Stockings_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -3070,7 +3070,7 @@
     {
       "name": "Tulip",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -3088,7 +3088,7 @@
     {
       "name": "Ghosts_G_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "👻"
     },
     {
@@ -3106,7 +3106,7 @@
     {
       "name": "Webs_G_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -3124,19 +3124,19 @@
     {
       "name": "Stockings_K_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Nova",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Molten",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -3148,13 +3148,13 @@
     {
       "name": "Hologram_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
       "name": "Gingercookie_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -3172,13 +3172,13 @@
     {
       "name": "Peppermint_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
       "name": "PredatorKnife",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🗡️"
     },
     {
@@ -3196,13 +3196,13 @@
     {
       "name": "Galactic",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Universe",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -3220,7 +3220,7 @@
     {
       "name": "Sandy_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -3238,25 +3238,25 @@
     {
       "name": "Lights_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
       "name": "Scarf_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Fade",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Combat",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🦇"
     },
     {
@@ -3286,7 +3286,7 @@
     {
       "name": "Stockings_G_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -3304,7 +3304,7 @@
     {
       "name": "TravelerAxe",
       "game": "mm2",
-      "price": 132,
+      "price": 133,
       "emoji": "🔪"
     },
     {
@@ -3328,13 +3328,13 @@
     {
       "name": "Leaves_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Squire",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -3352,61 +3352,61 @@
     {
       "name": "Cane_K_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Jigsaw",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Gothic_K_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Reptile",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Sketch",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Canes_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Santa_K_2018",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🎅"
     },
     {
       "name": "RBKnife",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🗡️"
     },
     {
       "name": "Wanwood",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Fusion",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -3418,25 +3418,25 @@
     {
       "name": "Lucky",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Snowflake_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Musical",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Waves_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -3460,19 +3460,19 @@
     {
       "name": "Pumpkin_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🎃"
     },
     {
       "name": "Sweetheart",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "❤️"
     },
     {
       "name": "SantaGun",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🎅🔫"
     },
     {
@@ -3496,13 +3496,13 @@
     {
       "name": "Clown",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Missing",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -3514,7 +3514,7 @@
     {
       "name": "Overseer",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔮"
     },
     {
@@ -3526,37 +3526,37 @@
     {
       "name": "Ornaments_K_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Hardened",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Floatie_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Frozen_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Ghastly_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Toy_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -3568,13 +3568,13 @@
     {
       "name": "ElfGun",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔫"
     },
     {
       "name": "Ghosts_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "👻"
     },
     {
@@ -3586,19 +3586,19 @@
     {
       "name": "BigKill",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "IceCamo_G_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "❄️"
     },
     {
       "name": "Infected",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -3622,13 +3622,13 @@
     {
       "name": "Painted_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Forest_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -3640,7 +3640,7 @@
     {
       "name": "Pumpkin_K_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🎃"
     },
     {
@@ -3652,7 +3652,7 @@
     {
       "name": "Brains_G_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -3670,7 +3670,7 @@
     {
       "name": "Hearts",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "❤️"
     },
     {
@@ -3682,7 +3682,7 @@
     {
       "name": "Stainless",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -3700,13 +3700,13 @@
     {
       "name": "Rune",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Marley",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -3724,7 +3724,7 @@
     {
       "name": "2015",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -3748,7 +3748,7 @@
     {
       "name": "Cheesy",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -3760,13 +3760,13 @@
     {
       "name": "Future",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Cookie_G_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -3778,7 +3778,7 @@
     {
       "name": "Hazmat",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -3790,7 +3790,7 @@
     {
       "name": "HighTech",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -3814,37 +3814,37 @@
     {
       "name": "Infected_K_2022",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Mistletoe_G_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Dog",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🐶"
     },
     {
       "name": "Present",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Pirate",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Slate",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -3856,31 +3856,31 @@
     {
       "name": "Striped_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Stars_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Starfish_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Carrots_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Wood_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -3898,7 +3898,7 @@
     {
       "name": "Canes_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -3928,73 +3928,73 @@
     {
       "name": "News",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Tree",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🎄"
     },
     {
       "name": "Nutcracker",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Ace",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Galaxy",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Elf_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Moon_K_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Gifts_G_2019",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Melon",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Log",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "HotChocolate_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Spectrum",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -4006,73 +4006,73 @@
     {
       "name": "Vortex",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Viper",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Bacon",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Damp",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Wooden",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Darkness_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🌑"
     },
     {
       "name": "Cracks_K_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Ghosts_K_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "👻"
     },
     {
       "name": "Eclipse_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Leaves_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Palms_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Predator",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -4084,13 +4084,13 @@
     {
       "name": "Noodle_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Nether",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -4102,7 +4102,7 @@
     {
       "name": "Splash",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -4120,7 +4120,7 @@
     {
       "name": "Phoenix",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -4132,7 +4132,7 @@
     {
       "name": "Strawberries_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
@@ -4156,13 +4156,13 @@
     {
       "name": "Jellyfish_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Lava_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔥"
     },
     {
@@ -4186,7 +4186,7 @@
     {
       "name": "UFOs_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🗡️"
     },
     {
@@ -4204,7 +4204,7 @@
     {
       "name": "TravelerAxeGold",
       "game": "mm2",
-      "price": 132,
+      "price": 133,
       "emoji": "🗡️"
     },
     {
@@ -4252,7 +4252,7 @@
     {
       "name": "Treats_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
@@ -4264,25 +4264,25 @@
     {
       "name": "Leaves_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
       "name": "Imbued",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Emerald",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Cherry",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -4294,13 +4294,13 @@
     {
       "name": "Candles_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "TNL",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -4336,7 +4336,7 @@
     {
       "name": "Fall_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -4348,7 +4348,7 @@
     {
       "name": "Hologram_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🗡️"
     },
     {
@@ -4390,7 +4390,7 @@
     {
       "name": "Lights_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -4426,13 +4426,13 @@
     {
       "name": "TravelerAxeSilver",
       "game": "mm2",
-      "price": 132,
+      "price": 133,
       "emoji": "🗡️"
     },
     {
       "name": "Aliens_G_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "👽"
     },
     {
@@ -4444,7 +4444,7 @@
     {
       "name": "Penguin_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🗡️"
     },
     {
@@ -4462,7 +4462,7 @@
     {
       "name": "Neon",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -4474,7 +4474,7 @@
     {
       "name": "GingerGun",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔫"
     },
     {
@@ -4510,7 +4510,7 @@
     {
       "name": "Carrot",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -4522,7 +4522,7 @@
     {
       "name": "Kraken_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -4534,7 +4534,7 @@
     {
       "name": "Hunter_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -4564,7 +4564,7 @@
     {
       "name": "Ornament1",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -4576,7 +4576,7 @@
     {
       "name": "Candle_K_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -4588,7 +4588,7 @@
     {
       "name": "Snoop",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -4606,7 +4606,7 @@
     {
       "name": "Linked",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -4630,7 +4630,7 @@
     {
       "name": "Cheddar",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -4648,25 +4648,25 @@
     {
       "name": "Wraith_G_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "iRevolver",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔫"
     },
     {
       "name": "Frostbird",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "❄️"
     },
     {
       "name": "Tiger",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -4684,7 +4684,7 @@
     {
       "name": "Aid",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -4696,7 +4696,7 @@
     {
       "name": "Shaded",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -4714,7 +4714,7 @@
     {
       "name": "Aquarium_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -4726,7 +4726,7 @@
     {
       "name": "GhostRbx_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "👻"
     },
     {
@@ -4738,7 +4738,7 @@
     {
       "name": "Lava_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔥"
     },
     {
@@ -4750,7 +4750,7 @@
     {
       "name": "Cursed_K_2024",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -4768,7 +4768,7 @@
     {
       "name": "Ribbon_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -4780,109 +4780,109 @@
     {
       "name": "WitchBrew_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Bones_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Clown_G",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Snowfall_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Witch",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Marina",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Paper",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Retro_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Circuit",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "GreenFire",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔥"
     },
     {
       "name": "Hacker",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Steambird",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Xbox",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Ghosts_K_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "👻"
     },
     {
       "name": "Chips",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Midnight",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Bear",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Traveller",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -4894,7 +4894,7 @@
     {
       "name": "Web",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -4912,19 +4912,19 @@
     {
       "name": "Witch_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Spring_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Ornament2",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -4942,25 +4942,25 @@
     {
       "name": "Portal_G_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Gifted",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Pine_G_2019",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Ice",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "❄️"
     },
     {
@@ -4978,7 +4978,7 @@
     {
       "name": "Frozen_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -4990,13 +4990,13 @@
     {
       "name": "Gifts_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Doritos",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -5014,25 +5014,25 @@
     {
       "name": "OverseerKnife",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🗡️🔮"
     },
     {
       "name": "Sparkle",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Oily",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Bat",
       "game": "mm2",
-      "price": 0.01,
+      "price": 3.3,
       "emoji": "🦇"
     },
     {
@@ -5044,7 +5044,7 @@
     {
       "name": "Sunny_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -5056,7 +5056,7 @@
     {
       "name": "Skull_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -5074,25 +5074,25 @@
     {
       "name": "Spider_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Donut",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "MoltenKnife",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
       "name": "Patrick",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -5104,19 +5104,19 @@
     {
       "name": "Elf2017",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Love_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Bones",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -5128,7 +5128,7 @@
     {
       "name": "Striped_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -5146,7 +5146,7 @@
     {
       "name": "Mummy",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -5158,7 +5158,7 @@
     {
       "name": "BluesteelGun",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔫"
     },
     {
@@ -5176,13 +5176,13 @@
     {
       "name": "Portal_K_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Lovely",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -5230,37 +5230,37 @@
     {
       "name": "Gingerbread_G_2022",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Gingerheart_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "❤️"
     },
     {
       "name": "Brush",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Hive",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Love",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Cat",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🐱"
     },
     {
@@ -5284,19 +5284,19 @@
     {
       "name": "EmberbowChroma",
       "game": "mm2",
-      "price": 95,
+      "price": 105,
       "emoji": "🏹🌈"
     },
     {
       "name": "Emberscythe",
       "game": "mm2",
-      "price": 10.5,
+      "price": 12,
       "emoji": "🔥⚔️"
     },
     {
       "name": "Emberbow",
       "game": "mm2",
-      "price": 10.5,
+      "price": 12,
       "emoji": "🏹🔥"
     },
     {
@@ -5320,7 +5320,7 @@
     {
       "name": "EmberscytheChroma",
       "game": "mm2",
-      "price": 130,
+      "price": 140,
       "emoji": "⚔️🌈"
     },
     {
@@ -5350,13 +5350,13 @@
     {
       "name": "Blossom",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Rainbow",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🌈"
     },
     {
@@ -5368,13 +5368,13 @@
     {
       "name": "Doge",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🐶"
     },
     {
       "name": "Pepper",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -5434,7 +5434,7 @@
     {
       "name": "HauntedHouse_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🗡️"
     },
     {
@@ -5464,7 +5464,7 @@
     {
       "name": "PumpkinPatch_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🎃🗡️"
     },
     {
@@ -5482,7 +5482,7 @@
     {
       "name": "Starry_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
@@ -5494,13 +5494,13 @@
     {
       "name": "Hearts_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "❤️🗡️"
     },
     {
       "name": "Frozen_G_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -5560,7 +5560,7 @@
     {
       "name": "Deathspeaker",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -5584,13 +5584,13 @@
     {
       "name": "TravelerAxeRed",
       "game": "mm2",
-      "price": 132,
+      "price": 133,
       "emoji": "🗡️"
     },
     {
       "name": "Spearmint_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
@@ -5614,7 +5614,7 @@
     {
       "name": "Xeno_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -5626,7 +5626,7 @@
     {
       "name": "Treats_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🗡️"
     },
     {
@@ -5656,7 +5656,7 @@
     {
       "name": "Abduction_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
@@ -5674,7 +5674,7 @@
     {
       "name": "UFOs_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
@@ -5686,13 +5686,13 @@
     {
       "name": "Arctic_K_2022",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Heartbreak_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "❤️🔫"
     },
     {
@@ -5722,7 +5722,7 @@
     {
       "name": "Ornaments_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
@@ -5740,13 +5740,13 @@
     {
       "name": "TravelerAxeBronze",
       "game": "mm2",
-      "price": 132,
+      "price": 133,
       "emoji": "🗡️"
     },
     {
       "name": "Abstract",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -5770,7 +5770,7 @@
     {
       "name": "Bats_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🦇🗡️"
     },
     {
@@ -5782,7 +5782,7 @@
     {
       "name": "Snowball_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -5800,7 +5800,7 @@
     {
       "name": "Wrapped_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🗡️"
     },
     {
@@ -5824,13 +5824,13 @@
     {
       "name": "Xeno_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔫"
     },
     {
       "name": "Frozen_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🗡️"
     },
     {
@@ -5896,49 +5896,49 @@
     {
       "name": "Aqua",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Decorated_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "LMFAO",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Snowball_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
       "name": "Ripper_G_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "SlouseClown",
       "game": "mm2",
-      "price": 0.05,
+      "price": 0.02,
       "emoji": "🗡️"
     },
     {
       "name": "Steel_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Toy_G_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -5950,7 +5950,7 @@
     {
       "name": "Splash_G",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -5974,13 +5974,13 @@
     {
       "name": "AduriteGun",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔫"
     },
     {
       "name": "Giftbag_K_2020",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -5992,13 +5992,13 @@
     {
       "name": "Goo",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Caution",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -6010,13 +6010,13 @@
     {
       "name": "Candies2017",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Spitfire",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔥"
     },
     {
@@ -6028,7 +6028,7 @@
     {
       "name": "PumpkinPatch_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🎃🔫"
     },
     {
@@ -6040,7 +6040,7 @@
     {
       "name": "Skyline_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -6052,13 +6052,13 @@
     {
       "name": "Snowglobe_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Peppermint_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -6070,7 +6070,7 @@
     {
       "name": "Sweet_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🗡️"
     },
     {
@@ -6088,7 +6088,7 @@
     {
       "name": "TreeKnife2023",
       "game": "mm2",
-      "price": 61,
+      "price": 60,
       "emoji": "🎄🗡️"
     },
     {
@@ -6124,79 +6124,79 @@
     {
       "name": "Biogun",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "☣️🔫"
     },
     {
       "name": "Cat_G_2021",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🐱"
     },
     {
       "name": "Hazard_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Wreaths_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Infiltrator",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Heart_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "❤️"
     },
     {
       "name": "Meadow_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Storm_K_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "WaterBalloons_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "💧"
     },
     {
       "name": "Aquarium_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Krypto",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Gingerbread_K_2022",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Choco",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -6214,19 +6214,19 @@
     {
       "name": "Plaid_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
       "name": "Clown_G_2024",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Korblox",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -6238,7 +6238,7 @@
     {
       "name": "Vines_K_2023",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -6256,7 +6256,7 @@
     {
       "name": "Passion",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
@@ -6268,25 +6268,25 @@
     {
       "name": "PolarBear_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🗡️"
     },
     {
       "name": "Roses",
       "game": "mm2",
-      "price": 0.02,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Plasmite",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Nightfire",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.08,
       "emoji": "🔥"
     },
     {
@@ -6304,7 +6304,7 @@
     {
       "name": "Flowerwood",
       "game": "mm2",
-      "price": 9.5,
+      "price": 4.7,
       "emoji": "🔪"
     },
     {
@@ -6322,13 +6322,13 @@
     {
       "name": "Static",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Elite",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -6340,7 +6340,7 @@
     {
       "name": "Coconut_K_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -6358,7 +6358,7 @@
     {
       "name": "Eyes_G_2025",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔫"
     },
     {
@@ -6370,7 +6370,7 @@
     {
       "name": "Paws_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -6442,43 +6442,43 @@
     {
       "name": "Bats_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Bombs_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
       "name": "Bramble_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔫"
     },
     {
       "name": "Brew_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Bubbles_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Bullets_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "CandyCorn_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -6490,61 +6490,61 @@
     {
       "name": "CandySwirl_K_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Candy_G_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.06,
       "emoji": "🔫"
     },
     {
       "name": "Candy_K_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Catseye_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔫"
     },
     {
       "name": "Catseye_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Cherries_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
       "name": "CookieGun",
       "game": "mm2",
-      "price": 8,
+      "price": 6.3,
       "emoji": "🍪"
     },
     {
       "name": "CookieGunChroma",
       "game": "mm2",
-      "price": 80,
+      "price": 60,
       "emoji": "🍪🌈"
     },
     {
       "name": "Cookies_G_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
       "name": "Cookies_K_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
@@ -6556,49 +6556,49 @@
     {
       "name": "Drool_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔫"
     },
     {
       "name": "Drool_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Duckies_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
       "name": "EmberbowBlue",
       "game": "mm2",
-      "price": 10.5,
+      "price": 12,
       "emoji": "🔫"
     },
     {
       "name": "EmberbowBronze",
       "game": "mm2",
-      "price": 10.5,
+      "price": 12,
       "emoji": "🔫"
     },
     {
       "name": "EmberbowGold",
       "game": "mm2",
-      "price": 10.5,
+      "price": 12,
       "emoji": "🔫"
     },
     {
       "name": "EmberbowSilver",
       "game": "mm2",
-      "price": 10.5,
+      "price": 12,
       "emoji": "🔫"
     },
     {
       "name": "Embergun_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔫"
     },
     {
@@ -6610,19 +6610,19 @@
     {
       "name": "Floral_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
       "name": "FrostRune_G_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.06,
       "emoji": "🔫"
     },
     {
       "name": "FrostRune_K_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -6634,7 +6634,7 @@
     {
       "name": "FrostingChroma",
       "game": "mm2",
-      "price": 32,
+      "price": 22,
       "emoji": "🧁🌈"
     },
     {
@@ -6646,55 +6646,55 @@
     {
       "name": "Gifts_G_2026",
       "game": "mm2",
-      "price": 0.11,
+      "price": 0.1,
       "emoji": "🔫"
     },
     {
       "name": "Gifts_K_2026",
       "game": "mm2",
-      "price": 0.11,
+      "price": 0.08,
       "emoji": "🔪"
     },
     {
       "name": "Gingerspray",
       "game": "mm2",
-      "price": 39,
+      "price": 18,
       "emoji": "🫚"
     },
     {
       "name": "GingersprayBlue",
       "game": "mm2",
-      "price": 39,
+      "price": 18,
       "emoji": "🔫"
     },
     {
       "name": "GingersprayBronze",
       "game": "mm2",
-      "price": 39,
+      "price": 18,
       "emoji": "🔫"
     },
     {
       "name": "GingersprayChroma",
       "game": "mm2",
-      "price": 150,
+      "price": 110,
       "emoji": "🫚🌈"
     },
     {
       "name": "GingersprayGold",
       "game": "mm2",
-      "price": 39,
+      "price": 18,
       "emoji": "🔫"
     },
     {
       "name": "GingerspraySilver",
       "game": "mm2",
-      "price": 39,
+      "price": 18,
       "emoji": "🔫"
     },
     {
       "name": "Glow_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -6706,13 +6706,13 @@
     {
       "name": "HauntedHouse_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Hexed_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -6724,7 +6724,7 @@
     {
       "name": "IcingChroma",
       "game": "mm2",
-      "price": 32,
+      "price": 22,
       "emoji": "🎂🌈"
     },
     {
@@ -6736,61 +6736,61 @@
     {
       "name": "Lollipop",
       "game": "mm2",
-      "price": 5.5,
+      "price": 4.8,
       "emoji": "🍭"
     },
     {
       "name": "LollipopBlue",
       "game": "mm2",
-      "price": 5.5,
+      "price": 4.8,
       "emoji": "🔪"
     },
     {
       "name": "LollipopBronze",
       "game": "mm2",
-      "price": 5.5,
+      "price": 4.8,
       "emoji": "🔪"
     },
     {
       "name": "LollipopChroma",
       "game": "mm2",
-      "price": 55,
+      "price": 40,
       "emoji": "🍭🌈"
     },
     {
       "name": "LollipopGold",
       "game": "mm2",
-      "price": 5.5,
+      "price": 4.8,
       "emoji": "🔪"
     },
     {
       "name": "LollipopSilver",
       "game": "mm2",
-      "price": 5.5,
+      "price": 4.8,
       "emoji": "🔪"
     },
     {
       "name": "MintHammer",
       "game": "mm2",
-      "price": 36,
+      "price": 18,
       "emoji": "🍬🔨"
     },
     {
       "name": "MintHammerChroma",
       "game": "mm2",
-      "price": 210,
+      "price": 115,
       "emoji": "🍬🔨🌈"
     },
     {
       "name": "Mints_G_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
       "name": "Neopolitan_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -6802,13 +6802,13 @@
     {
       "name": "Pier_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Plushies_K_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -6820,7 +6820,7 @@
     {
       "name": "Presents_G_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.02,
       "emoji": "🔫"
     },
     {
@@ -6832,25 +6832,25 @@
     {
       "name": "Raven_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Sand_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Scarytree_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Serpent_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
@@ -6862,13 +6862,13 @@
     {
       "name": "Skelly_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.06,
       "emoji": "🔪"
     },
     {
       "name": "Skulls_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -6898,13 +6898,13 @@
     {
       "name": "SnowWhisp_G_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.06,
       "emoji": "🔫"
     },
     {
       "name": "SnowWhisp_K_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
@@ -6934,7 +6934,7 @@
     {
       "name": "Sunset_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
@@ -6946,43 +6946,43 @@
     {
       "name": "Tourist_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Turtles_K_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔪"
     },
     {
       "name": "Wolf_G_2026",
       "game": "mm2",
-      "price": 0.01,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
       "name": "Wrapping_G_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.04,
       "emoji": "🔫"
     },
     {
       "name": "Wrapping_K_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.02,
       "emoji": "🔪"
     },
     {
       "name": "Wreath_G_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.06,
       "emoji": "🔫"
     },
     {
       "name": "Wreath_K_2026",
       "game": "mm2",
-      "price": 0.07,
+      "price": 0.04,
       "emoji": "🔪"
     }
   ]
