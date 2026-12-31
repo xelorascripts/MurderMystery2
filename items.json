@@ -226,7 +226,7 @@
     {
       "name": "BaubleChroma",
       "game": "mm2",
-      "price": 620,
+      "price": 640,
       "emoji": "🌈"
     },
     {
@@ -472,7 +472,7 @@
     {
       "name": "TreeGun2023",
       "game": "mm2",
-      "price": 72,
+      "price": 70,
       "emoji": "🎄🔫"
     },
     {
@@ -622,7 +622,7 @@
     {
       "name": "ConstellationChroma",
       "game": "mm2",
-      "price": 550,
+      "price": 560,
       "emoji": "🌈"
     },
     {
@@ -1240,7 +1240,7 @@
     {
       "name": "WatergunChroma",
       "game": "mm2",
-      "price": 43,
+      "price": 42,
       "emoji": "🌈💧"
     },
     {
@@ -1420,7 +1420,7 @@
     {
       "name": "VampireGunChroma",
       "game": "mm2",
-      "price": 480,
+      "price": 470,
       "emoji": "🧛🔫✨"
     },
     {
@@ -3304,7 +3304,7 @@
     {
       "name": "TravelerAxe",
       "game": "mm2",
-      "price": 133,
+      "price": 128,
       "emoji": "🔪"
     },
     {
@@ -4204,7 +4204,7 @@
     {
       "name": "TravelerAxeGold",
       "game": "mm2",
-      "price": 133,
+      "price": 128,
       "emoji": "🗡️"
     },
     {
@@ -4426,7 +4426,7 @@
     {
       "name": "TravelerAxeSilver",
       "game": "mm2",
-      "price": 133,
+      "price": 128,
       "emoji": "🗡️"
     },
     {
@@ -5290,13 +5290,13 @@
     {
       "name": "Emberscythe",
       "game": "mm2",
-      "price": 12,
+      "price": 11,
       "emoji": "🔥⚔️"
     },
     {
       "name": "Emberbow",
       "game": "mm2",
-      "price": 12,
+      "price": 11,
       "emoji": "🏹🔥"
     },
     {
@@ -5584,7 +5584,7 @@
     {
       "name": "TravelerAxeRed",
       "game": "mm2",
-      "price": 133,
+      "price": 128,
       "emoji": "🗡️"
     },
     {
@@ -5740,7 +5740,7 @@
     {
       "name": "TravelerAxeBronze",
       "game": "mm2",
-      "price": 133,
+      "price": 128,
       "emoji": "🗡️"
     },
     {
@@ -6088,7 +6088,7 @@
     {
       "name": "TreeKnife2023",
       "game": "mm2",
-      "price": 60,
+      "price": 58,
       "emoji": "🎄🗡️"
     },
     {
@@ -6526,13 +6526,13 @@
     {
       "name": "CookieGun",
       "game": "mm2",
-      "price": 6.3,
+      "price": 4.8,
       "emoji": "🍪"
     },
     {
       "name": "CookieGunChroma",
       "game": "mm2",
-      "price": 60,
+      "price": 55,
       "emoji": "🍪🌈"
     },
     {
@@ -6574,25 +6574,25 @@
     {
       "name": "EmberbowBlue",
       "game": "mm2",
-      "price": 12,
+      "price": 11,
       "emoji": "🔫"
     },
     {
       "name": "EmberbowBronze",
       "game": "mm2",
-      "price": 12,
+      "price": 11,
       "emoji": "🔫"
     },
     {
       "name": "EmberbowGold",
       "game": "mm2",
-      "price": 12,
+      "price": 11,
       "emoji": "🔫"
     },
     {
       "name": "EmberbowSilver",
       "game": "mm2",
-      "price": 12,
+      "price": 11,
       "emoji": "🔫"
     },
     {
@@ -6628,7 +6628,7 @@
     {
       "name": "Frosting",
       "game": "mm2",
-      "price": 3.5,
+      "price": 3.2,
       "emoji": "🧁"
     },
     {
@@ -6658,37 +6658,37 @@
     {
       "name": "Gingerspray",
       "game": "mm2",
-      "price": 18,
+      "price": 10.5,
       "emoji": "🫚"
     },
     {
       "name": "GingersprayBlue",
       "game": "mm2",
-      "price": 18,
+      "price": 10.5,
       "emoji": "🔫"
     },
     {
       "name": "GingersprayBronze",
       "game": "mm2",
-      "price": 18,
+      "price": 10.5,
       "emoji": "🔫"
     },
     {
       "name": "GingersprayChroma",
       "game": "mm2",
-      "price": 110,
+      "price": 90,
       "emoji": "🫚🌈"
     },
     {
       "name": "GingersprayGold",
       "game": "mm2",
-      "price": 18,
+      "price": 10.5,
       "emoji": "🔫"
     },
     {
       "name": "GingerspraySilver",
       "game": "mm2",
-      "price": 18,
+      "price": 10.5,
       "emoji": "🔫"
     },
     {
@@ -6718,7 +6718,7 @@
     {
       "name": "Icing",
       "game": "mm2",
-      "price": 3.5,
+      "price": 3.2,
       "emoji": "🎂"
     },
     {
@@ -6736,19 +6736,19 @@
     {
       "name": "Lollipop",
       "game": "mm2",
-      "price": 4.8,
+      "price": 4.5,
       "emoji": "🍭"
     },
     {
       "name": "LollipopBlue",
       "game": "mm2",
-      "price": 4.8,
+      "price": 4.5,
       "emoji": "🔪"
     },
     {
       "name": "LollipopBronze",
       "game": "mm2",
-      "price": 4.8,
+      "price": 4.5,
       "emoji": "🔪"
     },
     {
@@ -6760,25 +6760,25 @@
     {
       "name": "LollipopGold",
       "game": "mm2",
-      "price": 4.8,
+      "price": 4.5,
       "emoji": "🔪"
     },
     {
       "name": "LollipopSilver",
       "game": "mm2",
-      "price": 4.8,
+      "price": 4.5,
       "emoji": "🔪"
     },
     {
       "name": "MintHammer",
       "game": "mm2",
-      "price": 18,
+      "price": 13,
       "emoji": "🍬🔨"
     },
     {
       "name": "MintHammerChroma",
       "game": "mm2",
-      "price": 115,
+      "price": 105,
       "emoji": "🍬🔨🌈"
     },
     {
